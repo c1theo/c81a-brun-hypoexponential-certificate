@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this certificate or proof, please cite it using the metadata below."
+title: "Hypoexponential Survival Sieve Certificate for Brun's Constant Upper Bound (C_81a < 2.075815)"
+type: software
+authors:
+  - family-names: Coleman
+    given-names: Theo
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/c1theo/c81a-brun-hypoexponential-certificate"
+keywords:
+  - analytic-number-theory
+  - bruns-constant
+  - twin-primes
+  - explicit-formula
+  - interval-arithmetic
+  - computer-assisted-proof
